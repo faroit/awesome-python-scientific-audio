@@ -121,6 +121,7 @@ The aim of this repository is to create a comprehensive, curated list of python 
 * [NTFLib](https://github.com/stitchfix/NTFLib) [:octocat:](https://github.com/stitchfix/NTFLib) - Sparse Beta-Divergence Tensor Factorization.
 * [NUSSL](https://interactiveaudiolab.github.io/project/nussl.html) [:octocat:](https://github.com/interactiveaudiolab/nussl) [:package:](https://pypi.python.org/pypi/nussl) - Holistic source separation framework including DSP methods and deep learning methods.
 * [NIMFA](http://nimfa.biolab.si) [:octocat:](https://github.com/marinkaz/nimfa) [:package:](https://pypi.python.org/pypi/nimfa) - Several flavors of non-negative-matrix factorization.
+* [stem-split-qa](https://github.com/vocalremover-one/stem-split-qa) [:octocat:](https://github.com/vocalremover-one/stem-split-qa) [:package:](https://pypi.org/project/stem-split-qa/) - Zero-dependency CLI using FFmpeg for auditing 4-stem source separation quality, lag-aligned null tests, and clipping-safe WAV mixing.
 
 #### Music Information Retrieval
 
