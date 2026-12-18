@@ -114,6 +114,7 @@ The aim of this repository is to create a comprehensive, curated list of python 
 * [Loudness](https://github.com/deeuu/loudness) [:octocat:](https://github.com/deeuu/loudness) - Perceived loudness, includes Zwicker, Moore/Glasberg model.
 * [pyloudnorm](https://www.christiansteinmetz.com/projects-blog/pyloudnorm) [:octocat:](https://github.com/csteinmetz1/pyloudnorm) - Audio loudness meter and normalization, implements ITU-R BS.1770-4.
 * [Sound Field Synthesis Toolbox](http://www.sfstoolbox.org) [:octocat:](https://github.com/sfstoolbox/sfs-python) [:package:](https://pypi.python.org/pypi/sfs/) - Sound Field Synthesis Toolbox.
+* [Quiet-Limit](https://github.com/nazeeh111/Quiet-Limit) [:octocat:](https://github.com/nazeeh111/Quiet-Limit) - Continuous bounds, checked CAD, and a blinded test protocol for how manufacturing tolerances change minimum acoustic absorber thickness (physical tests pending).
 
 #### Source Separation
 
