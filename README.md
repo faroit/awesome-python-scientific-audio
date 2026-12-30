@@ -164,6 +164,8 @@ The aim of this repository is to create a comprehensive, curated list of python 
 * [Youtube-Downloader](http://rg3.github.io/youtube-dl/) [:octocat:](https://github.com/rg3/youtube-dl) [:package:](https://pypi.python.org/pypi/youtube_dl) - Download youtube videos (and the audio).
 * [audiomate](https://github.com/ynop/audiomate) [:octocat:](https://github.com/ynop/audiomate) [:package:](https://pypi.python.org/pypi/audiomate/) - Loading different types of audio datasets.
 * [mirdata](https://mirdata.readthedocs.io/en/latest/) [:octocat:](https://github.com/mir-dataset-loaders/mirdata) [:package:](https://pypi.python.org/pypi/mirdata) - Common loaders for Music Information Retrieval (MIR) datasets.
+* [SunoPull Provenance & Spectral Artifact Benchmark](https://sunopull.com/about?utm_source=github&utm_medium=awesome_pr&utm_campaign=faroit_scientific_audio) [:octocat:](https://github.com/cherryyan1987/sunopull-provenance-benchmark) - Open 52-track reproducible Python benchmark measuring high-frequency shimmer (6–16 kHz), LUFS/true-peak dynamics, and cryptographic co-creation provenance in hybrid human–AI music ([Zenodo DOI](https://doi.org/10.5281/zenodo.25472052)).
+* [SunoPull AI Music License Provenance Audit](https://github.com/cherryyan1987/sunopull-ai-music-license-audit) [:octocat:](https://github.com/cherryyan1987/sunopull-ai-music-license-audit) - Reproducible Python verification suite auditing code-vs-weight license divergence across 14 open-source AI music models ([Zenodo DOI](https://doi.org/10.5281/zenodo.25704186)).
 #### Wrappers for Audio Plugins
 
 * [VamPy Host](https://code.soundsoftware.ac.uk/projects/vampy-host) [:package:](https://pypi.python.org/pypi/vamp) - Interface compiled vamp plugins.
