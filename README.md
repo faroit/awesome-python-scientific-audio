@@ -67,6 +67,7 @@ The aim of this repository is to create a comprehensive, curated list of python 
 * [SFS-Python](http://www.sfstoolbox.org) [:octocat:](https://github.com/sfstoolbox/sfs-python) [:package:](https://pypi.python.org/pypi/sfs/) - Sound Field Synthesis Toolbox.
 * [sound_field_analysis](https://appliedacousticschalmers.github.io/sound_field_analysis-py/) [:octocat:](https://github.com/AppliedAcousticsChalmers/sound_field_analysis-py) [:package:](https://pypi.org/project/sound-field-analysis/) - Analyze, visualize and process sound field data recorded by spherical microphone arrays.
 * [STFT](http://stft.readthedocs.io) [:octocat:](https://github.com/nils-werner/stft) [:package:](https://pypi.python.org/pypi/stft) - Standalone package for Short-Time Fourier Transform.
+* [stl2bem](https://github.com/Kwon-Junhyeong/stl2bem) [:octocat:](https://github.com/Kwon-Junhyeong/stl2bem) [:package:](https://pypi.org/project/stl2bem/) - Microphone array transfer functions and HRTFs from closed STL meshes, using the boundary element method (BEM).
 
 #### Feature extraction
 
